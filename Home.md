@@ -16,4 +16,13 @@ Some interesting links:
 * [http://carto.metro.free.fr/metro-london/](http://carto.metro.free.fr/metro-london/)
 * [https://www.whatdotheyknow.com/request/175555/response/438758/attach/3/LU%20Track%20Map.pdf](https://www.whatdotheyknow.com/request/175555/response/438758/attach/3/LU%20Track%20Map.pdf)
 * [An alternative TfL Tube map: Designer creates 'grid-like' London Underground plan using Beijing Subway as guide | London Evening Standard](https://www.standard.co.uk/news/london/designer-creates-gridlike-london-tube-map-using-beijing-subway-plan-as-guide-a4000411.html?amp)
-
+* [Subway Maps API - Home](http://subway.map.apievangelist.com/)
+* [https://www.cambooth.net/tutorial-round-corners-illustrator/](https://www.cambooth.net/tutorial-round-corners-illustrator/)
+* [http://www.nationalrail.co.uk/css/Network_Rail_national_map.pdf](http://www.nationalrail.co.uk/css/Network_Rail_national_map.pdf)
+* [https://www.aeracode.org/projects/twintubes/](https://www.aeracode.org/projects/twintubes/)
+* [Smart Tube Map](http://misc.oomap.co.uk/misc/tubemap/)
+* [https://api.tfl.gov.uk](https://api.tfl.gov.uk)
+* [www.jstott.me.uk/thesis/thesis-final.pdf](www.jstott.me.uk/thesis/thesis-final.pdf)
+* [Suprageography | A blog by Oliver O'Brien, researcher at UCL Department of Geography. Digital cartography, data visualisation.](http://oobrien.com/)
+* [Cambridge Pubs-Pubs - Google Fusion Tables](https://www.google.com/fusiontables/data?docid=1cKZNr9WZXIfC0G-ptCb6JYP1aMaiP8HdJpCIm_tV#rows:id=1)
+* [
