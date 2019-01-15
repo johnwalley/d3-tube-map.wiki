@@ -25,4 +25,4 @@ Some interesting links:
 * [www.jstott.me.uk/thesis/thesis-final.pdf](www.jstott.me.uk/thesis/thesis-final.pdf)
 * [Suprageography | A blog by Oliver O'Brien, researcher at UCL Department of Geography. Digital cartography, data visualisation.](http://oobrien.com/)
 * [Cambridge Pubs-Pubs - Google Fusion Tables](https://www.google.com/fusiontables/data?docid=1cKZNr9WZXIfC0G-ptCb6JYP1aMaiP8HdJpCIm_tV#rows:id=1)
-* [
+* [Getting a Bird’s Eye View of the World’s Subway Systems](https://www.citylab.com/transportation/2018/07/viewing-the-underground-from-the-sky/564491/)
