@@ -27,3 +27,5 @@ Some interesting links:
 * [Cambridge Pubs-Pubs - Google Fusion Tables](https://www.google.com/fusiontables/data?docid=1cKZNr9WZXIfC0G-ptCb6JYP1aMaiP8HdJpCIm_tV#rows:id=1)
 * [Getting a Bird’s Eye View of the World’s Subway Systems](https://www.citylab.com/transportation/2018/07/viewing-the-underground-from-the-sky/564491/)
 * [This Architect Has Painstakingly Standardized the World's Subway Maps](https://www.citylab.com/design/2014/04/architect-has-painstakingly-standardized-worlds-subway-maps/8843/)
+* [Map of Thameslink and Three Crossrails
+](https://notquitetangible.blogspot.com/2018/12/map-of-thameslink-and-three-crossrails.html)
